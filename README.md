@@ -248,10 +248,10 @@
 ## Education
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/education-mobile-still.svg?v=7">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/education-still.svg?v=7">
-  <source media="(max-width: 540px)" srcset="assets/education-mobile.svg?v=7">
-  <img src="assets/education.svg?v=7" alt="Master of Technology (Artificial Intelligence), IIT Jodhpur (01/2025 - 11/2026); Bachelor of Technology (Computer Science Engineering), Maharaja Agrasen Institute of Technology (08/2018 - 06/2022, 8.6 CGPA)" width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/education-mobile-still.svg?v=8">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/education-still.svg?v=8">
+  <source media="(max-width: 540px)" srcset="assets/education-mobile.svg?v=8">
+  <img src="assets/education.svg?v=8" alt="Master of Technology (Artificial Intelligence), IIT Jodhpur (01/2025 - 12/2026, completed; 7.9 CGPA); Bachelor of Technology (Computer Science Engineering), Maharaja Agrasen Institute of Technology (08/2018 - 06/2022, 8.6 CGPA)" width="100%">
 </picture>
 
 ## Connect
