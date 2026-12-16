@@ -97,6 +97,10 @@
 </picture>
 </a>
 
+<a href="https://github.com/Lakshay-13/NeXDE" target="_blank" rel="noopener noreferrer">
+  <img src="assets/projects/nexde.svg?v=1" alt="NeXDE. Python library for solving forward and inverse differential equations with physics-informed neural networks." width="100%">
+</a>
+
 <a href="https://pinnhub.nextgenaischool.in/" target="_blank" rel="noopener noreferrer">
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/pinnhub-mobile-still.svg?v=9">
