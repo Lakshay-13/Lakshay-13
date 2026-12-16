@@ -67,6 +67,12 @@
     "kind": "official Fren Shop logo",
     "original_sha256": "4309990bf8627043e786cd3f46801bdd4e853bcfc1ecb56c0be8b7e0144bdd07"
   },
+  "nexde": {
+    "source": "https://github.com/Lakshay-13/NeXDE/blob/main/assets/brand/logo.svg",
+    "sha256": "ffccb62fd8a735210c2ec0713a5cfd1516a166540b7747de388f82f01fde1034",
+    "file": "logos/nexde.svg",
+    "kind": "official project logo"
+  },
   "watermark": {
     "source": "Watermark Studio application: static/img/logo_watermark_studio.png",
     "website": "https://watermark.nextgenaischool.in/",

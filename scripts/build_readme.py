@@ -5,8 +5,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSET_VERSIONS = {"experience": 7, "education": 8, "toolkit": 7, "projects/notes": 10, "projects/music": 10, "projects/zinging": 12}
-PROJECT_ART_VERSION = 9
+ASSET_VERSIONS = {"experience": 7, "education": 9, "toolkit": 7, "projects/notes": 11, "projects/music": 11, "projects/zinging": 13}
+PROJECT_ART_VERSION = 10
 
 
 def picture(stem, alt, animated="svg", still="svg", link=None, width="100%"):

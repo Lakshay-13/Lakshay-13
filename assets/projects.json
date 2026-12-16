@@ -4,7 +4,7 @@
     "name": "FREN Bot",
     "category": "COMMUNITY / APPLIED AI",
     "color": "#2effbf",
-    "description": "AI-powered communities with games, moderation, social loops, AI utilities, and premium workflows.",
+    "description": "A Discord bot for community management and engagement, with moderation, AI tools, games, and social features.",
     "tags": [
       "Community",
       "AI utilities",
@@ -19,7 +19,7 @@
     "name": "NotifyMe",
     "category": "ANDROID / DEVELOPER TOOLS",
     "color": "#b9a7ff",
-    "description": "Profile-labelled alerts, local messaging, history sync, callbacks, and portable conversation data.",
+    "description": "An Android app for sending and organizing alerts by profile, with synced message history and callbacks that connect to other workflows.",
     "tags": [
       "Android",
       "Notifications",
@@ -34,7 +34,7 @@
     "name": "Host",
     "category": "PRODUCTS / FILE SHARING",
     "color": "#2effbf",
-    "description": "Upload images and documents, organize your files, and share them through simple public links.",
+    "description": "A file hosting service for uploading and organizing images and documents, then sharing them through public links.",
     "tags": [
       "File hosting",
       "Images & documents",
@@ -49,7 +49,7 @@
     "name": "ArtGridX",
     "category": "PRODUCTS / CREATIVE TOOLS",
     "color": "#2effbf",
-    "description": "Portfolio publishing for artists, studios, and creative independents.",
+    "description": "An artist profile studio for creating and publishing a personal portfolio, with templates, analytics, and custom domains.",
     "tags": [
       "Portfolios",
       "Publishing",
@@ -78,7 +78,7 @@
     "name": "Zinging",
     "category": "AGENTIC AI / AUTOMATION",
     "color": "#b9a7ff",
-    "description": "A self-evolving AI bot and agent ecosystem for adaptive communities, automation, and agentic utilities.",
+    "description": "A self-evolving Discord bot that brings banter, conversational AI, and automation to online communities.",
     "tags": [
       "Agents",
       "Automation",
@@ -103,11 +103,25 @@
     "artwork": "logos/frenshop.png"
   },
   {
+    "id": "nexde",
+    "name": "NeXDE",
+    "category": "RESEARCH / SCIENTIFIC ML",
+    "color": "#2effbf",
+    "description": "A Python library for solving forward and inverse differential equations with physics-informed neural networks, using equations, conditions, and observations as inputs.",
+    "tags": [
+      "Python",
+      "PINNs",
+      "Differential equations"
+    ],
+    "url": "https://github.com/Lakshay-13/NeXDE",
+    "artwork": "logos/nexde.svg"
+  },
+  {
     "id": "pinnhub",
     "name": "PINN Hub",
     "category": "RESEARCH / SCIENTIFIC ML",
     "color": "#b9a7ff",
-    "description": "A research hub for Physics-Informed Neural Networks and neural differential-equation experiments.",
+    "description": "An online research hub for physics-informed neural networks and neural differential equations, with model tools and workflows for scientific experiments.",
     "tags": [
       "PINNs",
       "Differential equations",
@@ -122,7 +136,7 @@
     "name": "Tree",
     "category": "SCIENCE / EDUCATION",
     "color": "#2effbf",
-    "description": "An interactive phylogenetic explorer for tracing evolutionary relationships, comparing branches, and opening species profiles.",
+    "description": "An interactive phylogenetic explorer for comparing evolutionary branches and viewing species profiles.",
     "tags": [
       "Phylogenetics",
       "Species profiles",
@@ -136,7 +150,7 @@
     "name": "Watermark Studio",
     "category": "PRODUCTS / PUBLISHING",
     "color": "#b9a7ff",
-    "description": "Protected publishing workspace for image watermarking, branded exports, document protection, and controlled content distribution with per-user history and admin visibility.",
+    "description": "A publishing workspace for watermarking images, protecting PDF and DOCX files, and sharing branded exports with per-user history.",
     "tags": [
       "Watermarking",
       "PDF/DOCX",
@@ -150,7 +164,7 @@
     "name": "RL-PINNs",
     "category": "RESEARCH / REINFORCEMENT LEARNING",
     "color": "#b9a7ff",
-    "description": "Adaptive Physics-Informed Neural Network training control loops through reinforcement learning.",
+    "description": "A reinforcement-learning framework for adapting how physics-informed neural networks are trained.",
     "tags": [
       "Reinforcement learning",
       "PINNs",
@@ -165,7 +179,7 @@
     "name": "RAGS-Demo",
     "category": "NLP / RETRIEVAL",
     "color": "#2effbf",
-    "description": "Retrieval-Augmented Generation demo for enhanced information retrieval and response generation.",
+    "description": "A retrieval-augmented generation demo that retrieves relevant information to ground language-model responses.",
     "tags": [
       "NLP",
       "AI"
@@ -179,7 +193,7 @@
     "name": "Classifying Periodic Variable Stars",
     "category": "DATA SCIENCE / ASTRONOMY",
     "color": "#b9a7ff",
-    "description": "Time-series ML project classifying four classes of periodic variable stars.",
+    "description": "A time-series classifier that identifies four classes of periodic variable stars.",
     "tags": [
       "ML",
       "Astronomy"
@@ -192,7 +206,7 @@
     "name": "Customer Relationship Prediction",
     "category": "DATA SCIENCE / PREDICTION",
     "color": "#b9a7ff",
-    "description": "Predicting churn, appetency, and up-selling behavior from marketing databases.",
+    "description": "A machine-learning model that predicts churn, appetency, and up-selling outcomes from customer data.",
     "tags": [
       "Marketing",
       "ML"
@@ -205,7 +219,7 @@
     "name": "Automated Notes Maker",
     "category": "SPEECH / AUTOMATION",
     "color": "#2effbf",
-    "description": "Tooling for automated note creation from audio recordings.",
+    "description": "A tool that turns audio recordings into automatically generated notes.",
     "tags": [
       "Speech",
       "Python"
@@ -219,7 +233,7 @@
     "name": "Music Genre Prediction",
     "category": "DATA SCIENCE / MUSIC",
     "color": "#2effbf",
-    "description": "Predicting music genres using data analysis and ML techniques.",
+    "description": "A machine-learning project that predicts music genres from audio.",
     "tags": [
       "Music",
       "Python"
@@ -233,7 +247,7 @@
     "name": "Code Image Generator",
     "category": "PYTHON / AUTOMATION",
     "color": "#b9a7ff",
-    "description": "Python-based tool for generating images from code snippets.",
+    "description": "A Python tool for turning code snippets into shareable images.",
     "tags": [
       "Python",
       "Automation"
@@ -246,7 +260,7 @@
     "name": "Morph Images",
     "category": "VISUAL TOOLS / GRAPH MORPHING",
     "color": "#2effbf",
-    "description": "Turn two or more graph images into a smooth morphing GIF, with adjustable frames and timing.",
+    "description": "A tool for turning graph images into smooth morphing GIFs with adjustable frame count and timing.",
     "tags": [
       "Graphs",
       "GIFs",
@@ -261,7 +275,7 @@
     "name": "Grid",
     "category": "CREATIVE CODE / GENERATIVE DESIGN",
     "color": "#2effbf",
-    "description": "Create customizable triangular tessellation patterns with colors, gradients, transparency, and high-resolution exports.",
+    "description": "A pattern generator for customizable triangular tessellations, with color, gradient, transparency, and high-resolution export controls.",
     "tags": [
       "Tessellation",
       "Patterns",
@@ -275,7 +289,7 @@
     "name": "SlideNext",
     "category": "AI / PRESENTATIONS",
     "color": "#2effbf",
-    "description": "Next-generation presentation platform for AI-assisted decks, education workflows, and structured storytelling.",
+    "description": "An AI-assisted presentation platform for creating structured slide decks and supporting education workflows.",
     "tags": [
       "Presentations",
       "AI",

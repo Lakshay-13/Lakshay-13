@@ -36,184 +36,189 @@
 
 <a href="https://lakshay-13.github.io/fren/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/fren-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/fren-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/fren-mobile.gif?v=9">
-  <img src="assets/projects/fren.gif?v=9" alt="FREN Bot. AI-powered communities with games, moderation, social loops, AI utilities, and premium workflows." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/fren-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/fren-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/fren-mobile.gif?v=10">
+  <img src="assets/projects/fren.gif?v=10" alt="FREN Bot. A Discord bot for community management and engagement, with moderation, AI tools, games, and social features." width="100%">
 </picture>
 </a>
 
 <a href="https://lakshay-13.github.io/notifyme/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/notifyme-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/notifyme-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/notifyme-mobile.gif?v=9">
-  <img src="assets/projects/notifyme.gif?v=9" alt="NotifyMe. Profile-labelled alerts, local messaging, history sync, callbacks, and portable conversation data." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/notifyme-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/notifyme-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/notifyme-mobile.gif?v=10">
+  <img src="assets/projects/notifyme.gif?v=10" alt="NotifyMe. An Android app for sending and organizing alerts by profile, with synced message history and callbacks that connect to other workflows." width="100%">
 </picture>
 </a>
 
 <a href="https://lakshay-13.github.io/host/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/host-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/host-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/host-mobile.gif?v=9">
-  <img src="assets/projects/host.gif?v=9" alt="Host. Upload images and documents, organize your files, and share them through simple public links." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/host-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/host-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/host-mobile.gif?v=10">
+  <img src="assets/projects/host.gif?v=10" alt="Host. A file hosting service for uploading and organizing images and documents, then sharing them through public links." width="100%">
 </picture>
 </a>
 
 <a href="https://artgridx.nextgenaischool.in/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/artgridx-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/artgridx-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/artgridx-mobile.svg?v=9">
-  <img src="assets/projects/artgridx.svg?v=9" alt="ArtGridX. Portfolio publishing for artists, studios, and creative independents." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/artgridx-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/artgridx-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/artgridx-mobile.svg?v=10">
+  <img src="assets/projects/artgridx.svg?v=10" alt="ArtGridX. An artist profile studio for creating and publishing a personal portfolio, with templates, analytics, and custom domains." width="100%">
 </picture>
 </a>
 
 <a href="https://url.nextgenaischool.in/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/url-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/url-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/url-mobile.gif?v=9">
-  <img src="assets/projects/url.gif?v=9" alt="URL Extractor. Resolve Tenor, Pinterest, Giphy, and KLIPY links into direct media URLs through an API." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/url-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/url-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/url-mobile.gif?v=10">
+  <img src="assets/projects/url.gif?v=10" alt="URL Extractor. Resolve Tenor, Pinterest, Giphy, and KLIPY links into direct media URLs through an API." width="100%">
 </picture>
 </a>
 
 <a href="https://lakshay-13.github.io/zinging/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/zinging-mobile-still.svg?v=12">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/zinging-still.svg?v=12">
-  <source media="(max-width: 540px)" srcset="assets/projects/zinging-mobile.gif?v=12">
-  <img src="assets/projects/zinging.gif?v=12" alt="Zinging. A self-evolving AI bot and agent ecosystem for adaptive communities, automation, and agentic utilities." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/zinging-mobile-still.svg?v=13">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/zinging-still.svg?v=13">
+  <source media="(max-width: 540px)" srcset="assets/projects/zinging-mobile.gif?v=13">
+  <img src="assets/projects/zinging.gif?v=13" alt="Zinging. A self-evolving Discord bot that brings banter, conversational AI, and automation to online communities." width="100%">
 </picture>
 </a>
 
 <a href="https://www.nextgenaischool.in/fren" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/frenshop-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/frenshop-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/frenshop-mobile.svg?v=9">
-  <img src="assets/projects/frenshop.svg?v=9" alt="Fren Shop. Official shop and support hub for FREN with premium drops, updates, and community goodies." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/frenshop-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/frenshop-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/frenshop-mobile.svg?v=10">
+  <img src="assets/projects/frenshop.svg?v=10" alt="Fren Shop. Official shop and support hub for FREN with premium drops, updates, and community goodies." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/NeXDE" target="_blank" rel="noopener noreferrer">
-  <img src="assets/projects/nexde.svg?v=1" alt="NeXDE. Python library for solving forward and inverse differential equations with physics-informed neural networks." width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/nexde-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/nexde-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/nexde-mobile.svg?v=10">
+  <img src="assets/projects/nexde.svg?v=10" alt="NeXDE. A Python library for solving forward and inverse differential equations with physics-informed neural networks, using equations, conditions, and observations as inputs." width="100%">
+</picture>
 </a>
 
 <a href="https://pinnhub.nextgenaischool.in/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/pinnhub-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/pinnhub-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/pinnhub-mobile.gif?v=9">
-  <img src="assets/projects/pinnhub.gif?v=9" alt="PINN Hub. A research hub for Physics-Informed Neural Networks and neural differential-equation experiments." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/pinnhub-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/pinnhub-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/pinnhub-mobile.gif?v=10">
+  <img src="assets/projects/pinnhub.gif?v=10" alt="PINN Hub. An online research hub for physics-informed neural networks and neural differential equations, with model tools and workflows for scientific experiments." width="100%">
 </picture>
 </a>
 
 <a href="https://tree.nextgenaischool.in/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/tree-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/tree-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/tree-mobile.svg?v=9">
-  <img src="assets/projects/tree.svg?v=9" alt="Tree. An interactive phylogenetic explorer for tracing evolutionary relationships, comparing branches, and opening species profiles." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/tree-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/tree-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/tree-mobile.svg?v=10">
+  <img src="assets/projects/tree.svg?v=10" alt="Tree. An interactive phylogenetic explorer for comparing evolutionary branches and viewing species profiles." width="100%">
 </picture>
 </a>
 
 <a href="https://watermark.nextgenaischool.in/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/watermark-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/watermark-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/watermark-mobile.svg?v=9">
-  <img src="assets/projects/watermark.svg?v=9" alt="Watermark Studio. Protected publishing workspace for image watermarking, branded exports, document protection, and controlled content distribution with per-user history and admin visibility." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/watermark-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/watermark-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/watermark-mobile.svg?v=10">
+  <img src="assets/projects/watermark.svg?v=10" alt="Watermark Studio. A publishing workspace for watermarking images, protecting PDF and DOCX files, and sharing branded exports with per-user history." width="100%">
 </picture>
 </a>
 
 <a href="https://lakshay-13.github.io/rl-pinn/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/rlpinn-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/rlpinn-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/rlpinn-mobile.gif?v=9">
-  <img src="assets/projects/rlpinn.gif?v=9" alt="RL-PINNs. Adaptive Physics-Informed Neural Network training control loops through reinforcement learning." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/rlpinn-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/rlpinn-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/rlpinn-mobile.gif?v=10">
+  <img src="assets/projects/rlpinn.gif?v=10" alt="RL-PINNs. A reinforcement-learning framework for adapting how physics-informed neural networks are trained." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/RAGS-Demo" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/rags-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/rags-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/rags-mobile.gif?v=9">
-  <img src="assets/projects/rags.gif?v=9" alt="RAGS-Demo. Retrieval-Augmented Generation demo for enhanced information retrieval and response generation." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/rags-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/rags-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/rags-mobile.gif?v=10">
+  <img src="assets/projects/rags.gif?v=10" alt="RAGS-Demo. A retrieval-augmented generation demo that retrieves relevant information to ground language-model responses." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/Classifying-Periodic-Variable-Stars" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/variable-stars-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/variable-stars-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/variable-stars-mobile.svg?v=9">
-  <img src="assets/projects/variable-stars.svg?v=9" alt="Classifying Periodic Variable Stars. Time-series ML project classifying four classes of periodic variable stars." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/variable-stars-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/variable-stars-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/variable-stars-mobile.svg?v=10">
+  <img src="assets/projects/variable-stars.svg?v=10" alt="Classifying Periodic Variable Stars. A time-series classifier that identifies four classes of periodic variable stars." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/Customer-Relationship-Prediction" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/customer-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/customer-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/customer-mobile.svg?v=9">
-  <img src="assets/projects/customer.svg?v=9" alt="Customer Relationship Prediction. Predicting churn, appetency, and up-selling behavior from marketing databases." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/customer-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/customer-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/customer-mobile.svg?v=10">
+  <img src="assets/projects/customer.svg?v=10" alt="Customer Relationship Prediction. A machine-learning model that predicts churn, appetency, and up-selling outcomes from customer data." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/Automated-Notes-Maker-from-Audio-Recordings" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/notes-mobile-still.svg?v=10">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/notes-still.svg?v=10">
-  <source media="(max-width: 540px)" srcset="assets/projects/notes-mobile.gif?v=10">
-  <img src="assets/projects/notes.gif?v=10" alt="Automated Notes Maker. Tooling for automated note creation from audio recordings." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/notes-mobile-still.svg?v=11">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/notes-still.svg?v=11">
+  <source media="(max-width: 540px)" srcset="assets/projects/notes-mobile.gif?v=11">
+  <img src="assets/projects/notes.gif?v=11" alt="Automated Notes Maker. A tool that turns audio recordings into automatically generated notes." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/Music-Genre-Prediction" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/music-mobile-still.svg?v=10">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/music-still.svg?v=10">
-  <source media="(max-width: 540px)" srcset="assets/projects/music-mobile.gif?v=10">
-  <img src="assets/projects/music.gif?v=10" alt="Music Genre Prediction. Predicting music genres using data analysis and ML techniques." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/music-mobile-still.svg?v=11">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/music-still.svg?v=11">
+  <source media="(max-width: 540px)" srcset="assets/projects/music-mobile.gif?v=11">
+  <img src="assets/projects/music.gif?v=11" alt="Music Genre Prediction. A machine-learning project that predicts music genres from audio." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/Code-Image-Generator" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/code-image-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/code-image-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/code-image-mobile.svg?v=9">
-  <img src="assets/projects/code-image.svg?v=9" alt="Code Image Generator. Python-based tool for generating images from code snippets." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/code-image-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/code-image-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/code-image-mobile.svg?v=10">
+  <img src="assets/projects/code-image.svg?v=10" alt="Code Image Generator. A Python tool for turning code snippets into shareable images." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/Morph-Images" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/morph-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/morph-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/morph-mobile.gif?v=9">
-  <img src="assets/projects/morph.gif?v=9" alt="Morph Images. Turn two or more graph images into a smooth morphing GIF, with adjustable frames and timing." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/morph-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/morph-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/morph-mobile.gif?v=10">
+  <img src="assets/projects/morph.gif?v=10" alt="Morph Images. A tool for turning graph images into smooth morphing GIFs with adjustable frame count and timing." width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Lakshay-13/grid" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/grid-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/grid-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/grid-mobile.svg?v=9">
-  <img src="assets/projects/grid.svg?v=9" alt="Grid. Create customizable triangular tessellation patterns with colors, gradients, transparency, and high-resolution exports." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/grid-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/grid-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/grid-mobile.svg?v=10">
+  <img src="assets/projects/grid.svg?v=10" alt="Grid. A pattern generator for customizable triangular tessellations, with color, gradient, transparency, and high-resolution export controls." width="100%">
 </picture>
 </a>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/slidenext-mobile-still.svg?v=9">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/slidenext-still.svg?v=9">
-  <source media="(max-width: 540px)" srcset="assets/projects/slidenext-mobile.svg?v=9">
-  <img src="assets/projects/slidenext.svg?v=9" alt="SlideNext. Next-generation presentation platform for AI-assisted decks, education workflows, and structured storytelling. Preview soon." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/slidenext-mobile-still.svg?v=10">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/slidenext-still.svg?v=10">
+  <source media="(max-width: 540px)" srcset="assets/projects/slidenext-mobile.svg?v=10">
+  <img src="assets/projects/slidenext.svg?v=10" alt="SlideNext. An AI-assisted presentation platform for creating structured slide decks and supporting education workflows. Preview soon." width="100%">
 </picture>
 
 <a href="https://www.nextgenaischool.in/" target="_blank" rel="noopener noreferrer"><img src="https://www.nextgenaischool.in/api/portfolio/full-stats.svg" alt="Live NextGenAISchool ecosystem statistics" width="100%"></a>
@@ -248,10 +253,10 @@
 ## Education
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/education-mobile-still.svg?v=8">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/education-still.svg?v=8">
-  <source media="(max-width: 540px)" srcset="assets/education-mobile.svg?v=8">
-  <img src="assets/education.svg?v=8" alt="Master of Technology (Artificial Intelligence), IIT Jodhpur (01/2025 - 12/2026, completed; 7.9 CGPA); Bachelor of Technology (Computer Science Engineering), Maharaja Agrasen Institute of Technology (08/2018 - 06/2022, 8.6 CGPA)" width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/education-mobile-still.svg?v=9">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/education-still.svg?v=9">
+  <source media="(max-width: 540px)" srcset="assets/education-mobile.svg?v=9">
+  <img src="assets/education.svg?v=9" alt="Master of Technology (Artificial Intelligence), IIT Jodhpur (01/2025 - 12/2026, 7.9 CGPA); Bachelor of Technology (Computer Science Engineering), Maharaja Agrasen Institute of Technology (08/2018 - 06/2022, 8.6 CGPA)" width="100%">
 </picture>
 
 ## Connect
