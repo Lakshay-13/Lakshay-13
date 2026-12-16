@@ -81,10 +81,10 @@
 
 <a href="https://lakshay-13.github.io/zinging/" target="_blank" rel="noopener noreferrer">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/zinging-mobile-still.svg?v=13">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/zinging-still.svg?v=13">
-  <source media="(max-width: 540px)" srcset="assets/projects/zinging-mobile.gif?v=13">
-  <img src="assets/projects/zinging.gif?v=13" alt="Zinging. A self-evolving Discord bot that brings banter, conversational AI, and automation to online communities." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="assets/projects/zinging-mobile-still.svg?v=14">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/zinging-still.svg?v=14">
+  <source media="(max-width: 540px)" srcset="assets/projects/zinging-mobile.svg?v=14">
+  <img src="assets/projects/zinging.svg?v=14" alt="Zinging. An auto-updating Discord cat bot for coding help, translation, memory, and server tools, with the dry wit, banter, and playful mischief of its serious-scholar persona." width="100%">
 </picture>
 </a>
 

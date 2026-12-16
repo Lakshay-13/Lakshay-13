@@ -76,17 +76,16 @@
   {
     "id": "zinging",
     "name": "Zinging",
-    "category": "AGENTIC AI / AUTOMATION",
-    "color": "#b9a7ff",
-    "description": "A self-evolving Discord bot that brings banter, conversational AI, and automation to online communities.",
+    "category": "DISCORD AI / COMMUNITY BOT",
+    "color": "#a8ff28",
+    "description": "An auto-updating Discord cat bot for coding help, translation, memory, and server tools, with the dry wit, banter, and playful mischief of its serious-scholar persona.",
     "tags": [
-      "Agents",
-      "Automation",
-      "Communities"
+      "Auto-updating",
+      "Scholar cat",
+      "Banter & mischief"
     ],
     "url": "https://lakshay-13.github.io/zinging/",
-    "artwork": "logos/zinging.png",
-    "loop_seconds": 5
+    "artwork": "showcase/zinging-cat.webp"
   },
   {
     "id": "frenshop",

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSET_VERSIONS = {"experience": 7, "education": 9, "toolkit": 7, "projects/notes": 11, "projects/music": 11, "projects/zinging": 13}
+ASSET_VERSIONS = {"experience": 7, "education": 9, "toolkit": 7, "projects/notes": 11, "projects/music": 11, "projects/zinging": 14}
 PROJECT_ART_VERSION = 10
 
 
